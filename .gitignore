@@ -1,0 +1,22 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Настройки PyCharm / IntelliJ IDEA
+.idea/
+
+# Кэш Python и артефакты сборки
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Артефакты Playwright / тестов
+test-results/
+playwright-report/
+.pytest_cache/
+
+# Секреты и локальные конфиги
+.env
